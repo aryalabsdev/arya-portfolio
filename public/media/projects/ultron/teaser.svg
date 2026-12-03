@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Concept teaser for Ultron, a project in development">
+  <rect width="1600" height="900" fill="#080808"/>
+
+  <!-- architectural hairlines -->
+  <g stroke="#1c1c1c" stroke-width="1" fill="none">
+    <path d="M200 0V900 M400 0V900 M600 0V900 M800 0V900 M1000 0V900 M1200 0V900 M1400 0V900"/>
+    <path d="M0 150H1600 M0 300H1600 M0 450H1600 M0 600H1600 M0 750H1600"/>
+  </g>
+
+  <!-- central portal -->
+  <g fill="none" stroke="#2f2f2f" stroke-width="2">
+    <rect x="585" y="210" width="430" height="480"/>
+    <rect x="640" y="255" width="320" height="390" transform="rotate(6 800 450)"/>
+    <rect x="700" y="320" width="200" height="260" transform="rotate(-4 800 450)"/>
+    <path d="M800 210V690 M585 450H1015"/>
+  </g>
+  <g stroke="#242424" stroke-width="1">
+    <path d="M585 210L1015 690 M1015 210L585 690"/>
+  </g>
+
+  <!-- withheld title -->
+  <text x="800" y="500" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="210" font-weight="700" letter-spacing="-8" fill="none" stroke="#454545" stroke-width="2">ULTRON</text>
+
+  <!-- editorial labels -->
+  <g font-family="Arial, Helvetica, sans-serif" fill="#888888">
+    <text x="70" y="72" font-size="18" letter-spacing="5">PROJECT / 04 — CLASSIFIED</text>
+    <text x="1530" y="72" text-anchor="end" font-size="18" letter-spacing="5">SIGNAL ACTIVE</text>
+    <text x="70" y="838" font-size="20" letter-spacing="4">IN DEVELOPMENT</text>
+    <text x="1530" y="838" text-anchor="end" font-size="20" letter-spacing="4">CASE STUDY SEALED</text>
+    <text x="800" y="838" text-anchor="middle" font-size="18" letter-spacing="6">PUBLIC RELEASE PENDING</text>
+  </g>
+
+  <!-- progress marks -->
+  <g stroke="#3a3a3a" stroke-width="2">
+    <path d="M70 790H450 M70 784V796 M450 784V796"/>
+    <path d="M1150 790H1530 M1150 784V796 M1530 784V796"/>
+  </g>
+  <g fill="#555555">
+    <circle cx="70" cy="790" r="4"/><circle cx="450" cy="790" r="4"/>
+    <circle cx="1150" cy="790" r="4"/><circle cx="1530" cy="790" r="4"/>
+  </g>
+
+  <!-- frame -->
+  <rect x="28" y="28" width="1544" height="844" fill="none" stroke="#292929" stroke-width="1"/>
+</svg>

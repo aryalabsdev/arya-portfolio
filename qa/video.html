@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Video QA</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+      video { width: 100vw; height: 100vh; object-fit: contain; }
+    </style>
+  </head>
+  <body>
+    <video id="v" src="iphone-hello.webm" muted playsinline preload="auto"></video>
+    <script>
+      window.ready = new Promise((resolve) => {
+        const v = document.getElementById('v')
+        v.addEventListener('loadedmetadata', () => resolve({ duration: v.duration, width: v.videoWidth, height: v.videoHeight }), { once: true })
+      })
+      window.seek = (time) => new Promise((resolve) => {
+        const v = document.getElementById('v')
+        v.addEventListener('seeked', () => resolve(v.currentTime), { once: true })
+        v.currentTime = time
+      })
+    </script>
+  </body>
+</html>
